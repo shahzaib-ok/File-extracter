@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>file name extracter</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+   
+    <h1>Easy to use: Enter the file you want to check the name</h1>
+    <div class="file-upload-container">
+        <input type="file" name="fileInput" id="fileInput" multiple>
+        <button id="extractBtn">Extract & Save</button>
+    </div>
+    <div class="filter-container">
+        <input type="text" id="filterName" placeholder="Filter by name...">
+        <select id="filterType">
+            <option value="">All Types</option>
+            <option value="image">Images</option>
+            <option value="video">Videos</option>
+            <option value="audio">Audio</option>
+            <option value="text">Text</option>
+            <option value="application">Applications</option>
+        </select>
+        <button id="clearStorage">Clear All</button>
+    </div>
+    <ul class="filesName" id="filesList">
+        <!-- File items will be rendered here -->
+    </ul>
+    <script src="script.js"></script>
+</body>
+</html>
